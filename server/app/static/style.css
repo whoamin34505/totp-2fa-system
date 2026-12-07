@@ -137,13 +137,15 @@ button:disabled {
     text-align: left;
 }
 
-.confirm-entry label {
+.confirm-entry label,
+#totp label {
     text-align: center;
     color: #596273;
     font-weight: 600;
 }
 
-#confirm-code {
+#confirm-code,
+#totp-code {
     text-align: center;
     font-size: 24px;
     letter-spacing: 8px;
@@ -152,7 +154,8 @@ button:disabled {
     border: 2px solid #cbd0d8;
 }
 
-#confirm-code:focus {
+#confirm-code:focus,
+#totp-code:focus {
     border-color: #596b88;
     outline: none;
     box-shadow: 0 0 0 3px rgba(89, 107, 136, 0.2);
